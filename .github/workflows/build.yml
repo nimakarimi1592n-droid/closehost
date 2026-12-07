@@ -15,3 +15,5 @@ source/main.o: source/main.c
 
 clean:
 	rm -f $(OBJS) $(TARGET).elf
+
+.PHONY: all clean
